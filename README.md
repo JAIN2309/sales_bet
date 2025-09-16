@@ -15,16 +15,6 @@ This project demonstrates my ability to design **modern, interactive UI/UX**, wr
 
 ---
 
-## 📸 Demo & Screenshots
-
-
-
-| Odds Slider | Countdown Timer | Real-time Updates |
-|-------------|----------------|-------------------|
-| ![slider](assets/screenshots/slider.png) | ![timer](assets/screenshots/timer.png) | ![updates](assets/screenshots/updates.png) |
-
----
-
 ## 🛠 Architecture & Folder Structure
 lib/
 ├── main.dart # Entry point
